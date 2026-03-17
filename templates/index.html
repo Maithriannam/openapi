@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Text Generator</title>
+</head>
+
+<body>
+
+<h2>AI Text Generator</h2>
+
+<form action="/generate" method="POST">
+    <input type="text" name="prompt" placeholder="Enter your prompt" required>
+    <button type="submit">Generate</button>
+</form>
+
+{% if generated_text %}
+<h3>Generated Text:</h3>
+<p>{{ generated_text }}</p>
+{% endif %}
+
+</body>
+</html>
